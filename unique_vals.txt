@@ -1,0 +1,42 @@
+--- emp_title ---
+Count: 37934
+['Engineering' 'Call Center Manager' nan 'Hearing Instrument Specialist'
+ 'office manager' 'Social Service Community Planner' 'Lab Manager'
+ 'Sr. Business Systems Analyst' 'RN' 'System Administrator'
+ 'Administrative Assistant' 'National Sales Manager' 'Head bartender'
+ 'DYN Corp' 'CPhT' 'Warehouse Foreman' 'President' 'restaurant'
+ 'Sievers Insurance Agency' 'Teacher ']
+
+--- emp_length ---
+Count: 12
+['10+ years' nan '1 year' '5 years' '6 years' '2 years' '4 years'
+ '8 years' '3 years' '< 1 year' '9 years' '7 years']
+
+--- home_ownership ---
+Count: 6
+['OWN' 'RENT' 'MORTGAGE' 'ANY' 'OTHER' 'NONE']
+
+--- addr_state ---
+Count: 50
+['PA' 'MI' 'NM' 'FL' 'WA' 'IL' 'CA' 'MT' 'GA' 'RI' 'SC' 'NJ' 'WI' 'WY'
+ 'OH' 'NY' 'IN' 'AL' 'KS' 'MS']
+
+--- application_type ---
+Count: 2
+['Individual' 'Joint App']
+
+--- verification_status_joint ---
+Count: 4
+[nan 'Not Verified' 'Verified' 'Source Verified']
+
+--- sec_app_earliest_cr_line ---
+Count: 475
+[nan 'Oct-1998' 'Jun-1993' 'Dec-2000' 'May-2007' 'Aug-2013' 'Nov-2008'
+ 'Sep-2006' 'Apr-2017' 'Nov-1994' 'Nov-1985' 'Apr-2003' 'Jul-2001'
+ 'Oct-2000' 'Dec-2008' 'Aug-1994' 'Nov-2001' 'Oct-2014' 'Apr-1982'
+ 'Feb-2008']
+
+--- disbursement_method ---
+Count: 2
+['Cash' 'DirectPay']
+
